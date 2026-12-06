@@ -1,7 +1,7 @@
 {
   "version": 5,
   "updatedAt": "2026-10-02T13:30:00Z",
-  "announcement": "Singapore server ပြန်သုံးလို့ရ",
+  "announcement": "Server ပြင်ပေးထားပါတယ်",
   "servers": [
     {
       "id": "S.P.Y_1",
@@ -14,6 +14,14 @@
       "id": "S.P.Y_2",
       "name": "Singapore",
       "config_url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphdXFkaGtvdHBxenZzZWdi@91.192.81.157:41806",
+      "bandwidth": "0B - 0.00 / 40 GB",
+      "limit": "Limit - 1 Month"
+},
+
+{
+      "id": "S.P.Y_3",
+      "name": "Japanese",
+      "config_url": "ss://YWVzLTI1Ni1nY206U1NFZ3dqM1NENkRZTEJsdUhOY3FyMHc5R3Z6VVg2bG02dGVmL2VOL3dTTT0@5.104.83.138:26687",
       "bandwidth": "0B - 0.00 / 40 GB",
       "limit": "Limit - 1 Month"
 }
