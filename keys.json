@@ -16,6 +16,15 @@
       "config_url": "ss://YWVzLTI1Ni1nY206SnVJcFVlUnlhSGlMeEF6Mm1uRnlGUTN5bld1VFRxMXpabDZPMEluNVFWOD0@5.104.83.138:35402",
       "bandwidth": "0B - 0.00 / 40 GB",
       "limit": "Limit - 1 Month"
+},
+
+{
+      "id": "S.P.Y_3",
+      "name": "Myanmar",
+      "config_url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXOUtnUTl1RHJoajZodU8xTXhFNlNO@162.222.206.110:19147
+",
+      "bandwidth": "0B - 0.00 / 30 GB",
+      "limit": "Limit - 1 Month"
 }
 
   ]
