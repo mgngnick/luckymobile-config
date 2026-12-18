@@ -13,25 +13,10 @@
 {
       "id": "S.P.Y_2",
       "name": "Singapore",
-      "config_url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphdXFkaGtvdHBxenZzZWdi@91.192.81.157:41806",
+      "config_url": "ss://YWVzLTI1Ni1nY206SnVJcFVlUnlhSGlMeEF6Mm1uRnlGUTN5bld1VFRxMXpabDZPMEluNVFWOD0@5.104.83.138:35402",
       "bandwidth": "0B - 0.00 / 40 GB",
       "limit": "Limit - 1 Month"
-},
-
-{
-      "id": "S.P.Y_3",
-      "name": "Myanmar",
-      "config_url": "ss://YWVzLTEyOC1nY206WWhzck45SVRzb25Vak9vMEV0ZUVacmdCT0ZLd085aHhsZnh0VDdmb0o4RT0@193.124.188.191:50418",
-      "bandwidth": "0B - 0.00 / 30 GB",
-      "limit": "Limit - 1 Month"
-},
-
-{
-      "id": "S.P.Y_4",
-      "name": "Thailand",
-      "config_url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWMGhEVkFxSzNnUHRxalVMNHBuUW5O@45.136.255.198:9150",
-      "bandwidth": "0B - 0.00 / 30 GB",
-      "limit": "Limit - 1 Month"
 }
+
   ]
 }
