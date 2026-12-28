@@ -1,12 +1,12 @@
 {
   "version": 5,
   "updatedAt": "2026-10-02T13:30:00Z",
-  "announcement": "serverတေ ပြင်ပေးထားပါတယ်",
+  "announcement": "Thailand server လဲ သုံးလို့ရ",
   "servers": [
     {
   "id": "S.P.Y_1",
-  "name": "United States",
-  "config_url": "ss://YWVzLTI1Ni1nY206R1BFNmJlcHViRWd1ZFRsN240VW1McWdyTHRZMnA0MUJUaTVuMUpWb0VuRT0@5.104.83.138:50410",
+  "name": "Thailand",
+  "config_url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCM3M2N3VaVFhYRWdGNXNWVUVKZUFZ@91.192.81.157:45609",
   "bandwidth": "0B - 0.00 / 40 GB",
   "limit": "Limit - 1 Month"
 },
