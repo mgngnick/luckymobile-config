@@ -1,7 +1,7 @@
 {
   "version": 5,
   "updatedAt": "2026-10-02T13:30:00Z",
-  "announcement": "Thailand server လဲ သုံးလို့ရ",
+  "announcement": "Server အကုန်ချိတ်ရလို့ပါတယ်",
   "servers": [
     {
   "id": "S.P.Y_1",
@@ -31,6 +31,14 @@
       "config_url": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptUy9MVUpZVnkzNDlkbDh6b2VaNCtJWkx1ZDdyeWNuT25VYlg3QUY2SGpZPQ@83.147.234.140:19765",
       "bandwidth": "0B - 0.00 / 30 GB",
       "limit": "Limit - 1 Month"
+},
+
+{
+  "id": "S.P.Y_5",
+  "name": "Canada",
+  "config_url": "ss://YWVzLTEyOC1nY206Qm13enZwZ0hKc1RtSXZCa2o3czZablJCSTZvVURWeG9qOXlFK1R2bEsxbz0@13.140.71.56:31940",
+  "bandwidth": "0B - 0.00 / 40 GB",
+  "limit": "Limit - 1 Month"
 }
 
   ]
